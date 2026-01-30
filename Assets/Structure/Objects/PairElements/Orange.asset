@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0fbb32ec9c0cd1a41b6edee0c9ce4ff5, type: 3}
+  m_Name: Orange
+  m_EditorClassIdentifier: 
+  Id: 4
+  ObjectPicture: {fileID: 2447071324238247671, guid: 07478cb1189abe24c9fca46dcec5528f, type: 3}
+  ObjectPrefab: {fileID: 2850803149334702690, guid: ce0e7476813f5ca4aa14b6dce83b36e2, type: 3}
